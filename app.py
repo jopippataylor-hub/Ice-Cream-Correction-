@@ -10,7 +10,7 @@ def reset_game() -> None:
         st.session_state.pop(key, None)
 
 
-st.set_page_config(page_title="Speaking Sleuth", page_icon="🍦")
+st.set_page_config(page_title="Ice Cream Correction", page_icon="🍦")
 
 if "question_order" not in st.session_state:
     question_order = list(range(len(QUESTIONS)))
@@ -22,8 +22,8 @@ if "question_order" not in st.session_state:
     st.session_state.answered = False
     st.session_state.correct = False
 
-st.title("🍦 Speaking Sleuth 🍦")
-st.write("Fix each sentence from speaking club. Earn one ice cream for every correct correction!")
+st.title("🍦 Ice Cream Correction 🍦")
+st.write("Fix each sentence from the speaking test. Earn one ice cream for every correct correction!")
 
 total_questions = len(st.session_state.question_order)
 question_index = st.session_state.question_index
